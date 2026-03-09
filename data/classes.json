@@ -1,0 +1,14 @@
+[
+    {
+        "id": 2,
+        "name": "MFaktor",
+        "floor": 3,
+        "size": 25
+    },
+    {
+        "id": 3,
+        "name": "Google",
+        "floor": 2,
+        "size": 30
+    }
+]

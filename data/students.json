@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Ali",
+        "age": 25,
+        "class_id": 2
+    },
+    {
+        "id": 2,
+        "name": "Akbar",
+        "age": 25,
+        "class_id": 2
+    },
+    {
+        "id": 3,
+        "name": "Tomas",
+        "age": 25,
+        "class_id": 2
+    },
+    {
+        "id": 4,
+        "name": "Alex",
+        "age": 25,
+        "class_id": 3
+    },
+    {
+        "id": 5,
+        "name": "Jimmy",
+        "age": 25,
+        "class_id": 3
+    }
+]
